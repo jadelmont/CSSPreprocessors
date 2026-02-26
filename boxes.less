@@ -1,0 +1,31 @@
+.box-style(@color, @size) {
+    background-color: @color;
+    width: @size;
+    height: @size;
+    border-radius: 8px;
+    border: 2px solid black;
+}
+
+.red-box {
+    .box-style(@red, 100px);
+}
+
+.blue-box {
+    .box-style(@blue, 200px);
+}
+
+.green-box {
+    .box-style(@green, 250px);
+}
+
+.purple-box {
+    .box-style(@purple, 50px);
+}
+
+.box-container {
+    margin-top: 80px;
+    margin-bottom: 80px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
